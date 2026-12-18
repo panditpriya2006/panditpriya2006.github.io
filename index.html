@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Priya Pandit — Computer Science, UC San Diego</title>
+  <meta name="description" content="Priya Pandit is a Computer Science student at UC San Diego working across software engineering, neuromorphic computing, robotics, and AI automation.">
+  <meta name="author" content="Priya Pandit">
+  <meta name="theme-color" content="#F4F1EA">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Priya Pandit — Computer Science, UC San Diego">
+  <meta property="og:description" content="Building software, exploring intelligent systems, and turning ideas into reality.">
+  <meta property="og:url" content="https://panditpriya2006.github.io/">
+  <link rel="canonical" href="https://panditpriya2006.github.io/">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+  <script src="demos.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================== NAVIGATION ============================== -->
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="#home" aria-label="Priya Pandit — back to top">
+        <span class="nav-brand-name">Priya Pandit</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <ul>
+          <li><a href="#home" data-nav-link="home">Home</a></li>
+          <li><a href="#about" data-nav-link="about">About</a></li>
+          <li><a href="#experience" data-nav-link="experience">Experience</a></li>
+          <li><a href="#projects" data-nav-link="projects">Projects</a></li>
+          <li><a href="#skills" data-nav-link="skills">Skills</a></li>
+          <li><a href="#leadership" data-nav-link="leadership">Leadership</a></li>
+          <li><a href="#contact" data-nav-link="contact">Contact</a></li>
+          <li class="nav-resume"><a href="assets/documents/Priya_Pandit_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================================ HERO ================================= -->
+    <section class="hero" id="home" data-section="home" aria-labelledby="hero-name">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow reveal">Computer Science <span class="dot-sep" aria-hidden="true"></span> UC San Diego</p>
+
+          <h1 class="hero-name reveal" id="hero-name">Priya Pandit</h1>
+
+          <p class="hero-headline reveal">
+            Building software, exploring <em>intelligent systems</em>, and turning ideas into reality.
+          </p>
+
+          <p class="hero-intro reveal">
+            I'm a Computer Science student at UC San Diego interested in software engineering,
+            intelligent systems, embedded computing, and machine learning. I enjoy building practical
+            software, working across hardware and software, and exploring how technology can solve
+            meaningful problems.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn--solid" href="#projects">View projects <span class="btn-arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--line" href="assets/documents/Priya_Pandit_Resume.pdf" target="_blank" rel="noopener">Resume <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </div>
+
+          <ul class="hero-social reveal" aria-label="Profiles">
+            <li><a data-profile="github" href="https://github.com/panditpriya2006" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a data-profile="linkedin" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a data-profile="email">Email</a></li>
+          </ul>
+        </div>
+
+        <aside class="hero-side reveal">
+          <figure class="media">
+            <div class="media-frame" style="--ar: 4 / 5">
+              <!-- REPLACE: add  <img src="assets/images/portrait.jpg" alt="Portrait of Priya Pandit">  here -->
+              <div class="ph" aria-hidden="true">
+                <span class="ph-mono">PP</span>
+                <span class="ph-label">Portrait<br><code>assets/images/portrait.jpg</code></span>
+              </div>
+            </div>
+          </figure>
+
+          <dl class="now">
+            <div>
+              <dt>Now</dt>
+              <dd>Research at the ISN Lab &amp; Cognitive Robotics Lab, UC San Diego</dd>
+            </div>
+            <div>
+              <dt>Next</dt>
+              <dd>Northrop Grumman — incoming intern, Summer 2027</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <figure class="raster wrap reveal" aria-label="Animated spike raster: a decorative visualization of simulated neurons firing">
+        <canvas class="raster-canvas" aria-hidden="true"></canvas>
+        <figcaption class="raster-caption">
+          <span>Fig. 0 — A simulated spike raster, drawn live. Each tick is a neuron firing.</span>
+          <span class="raster-hint">Move your cursor across it to excite the network.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+
+    <!-- ================================ ABOUT ================================ -->
+    <section class="section" id="about" data-section="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">01</span>About</p>
+          <h2 class="section-title" id="about-title">I like problems that cross boundaries — between software and the hardware it runs on, and between systems and the people who use them.</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p>
+              At UC San Diego's Integrated Systems Neuroengineering Lab, that means writing a
+              bit-accurate simulator for neuromorphic FPGA hardware and tracing integration bugs
+              down to the hardware level. At the Cognitive Robotics Lab, it means
+              helping a museum robot respond to the emotional cues of the visitors it's guiding.
+            </p>
+            <p>
+              Outside the lab, I've built production software at Boeing, AI and automation features
+              for enterprise clients at CourtAvenue, and voice-driven scheduling at Kynos.ai. Across
+              all of it, I care about the same things: understanding a system all the way down,
+              making it reliable, and leaving it easier for the next person to work on.
+            </p>
+          </div>
+
+          <div class="about-side">
+            <div class="edu reveal">
+              <h3 class="mini-title">Education</h3>
+              <p class="edu-school">University of California, San Diego</p>
+              <ol class="edu-list">
+                <li>
+                  <span class="edu-degree">M.S. Computer Science</span>
+                  <span class="edu-meta">Expected June 2028</span>
+                </li>
+                <li>
+                  <span class="edu-degree">B.S. Computer Science</span>
+                  <span class="edu-meta">Expected June 2027</span>
+                  <span class="edu-detail">GPA 3.94 / 4.00 · Chancellor's Honors List</span>
+                </li>
+              </ol>
+            </div>
+
+            <div class="interests reveal">
+              <h3 class="mini-title">Interests</h3>
+              <ul class="interest-list">
+                <li>Software engineering</li>
+                <li>Embedded systems</li>
+                <li>Neuromorphic computing</li>
+                <li>Artificial intelligence</li>
+                <li>Machine learning</li>
+                <li>Data science</li>
+                <li>Robotics</li>
+                <li>Computer graphics</li>
+                <li>Hardware/software integration</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================== EXPERIENCE ============================= -->
+    <section class="section section--tint" id="experience" data-section="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="kicker"><span class="kicker-num">02</span>Experience</p>
+            <h2 class="section-title" id="experience-title">Research labs, industry teams, and the work in between.</h2>
+          </div>
+          <ul class="legend" aria-label="Status legend">
+            <li><span class="status-dot status-dot--upcoming" aria-hidden="true"></span>Upcoming</li>
+            <li><span class="status-dot status-dot--current" aria-hidden="true"></span>Current</li>
+            <li><span class="status-dot status-dot--past" aria-hidden="true"></span>Completed</li>
+          </ul>
+        </header>
+
+        <!-- ---------- Upcoming ---------- -->
+        <div class="xp-group">
+          <h3 class="xp-group-label reveal">Upcoming</h3>
+
+          <article class="xp xp--upcoming reveal">
+            <div class="xp-when">
+              <span class="status-dot status-dot--upcoming" aria-hidden="true"></span>
+              <span class="xp-date">Summer 2027</span>
+            </div>
+            <div class="xp-body">
+              <p class="badge badge--upcoming">Incoming Summer 2027</p>
+              <h4 class="xp-org">Northrop Grumman</h4>
+              <p class="xp-role">Incoming Engineering Software Tool Development Intern — Field Engineering</p>
+              <p class="xp-where">Northrop Grumman Mission Systems · Baltimore, Maryland</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- ---------- Current ---------- -->
+        <div class="xp-group">
+          <h3 class="xp-group-label reveal">Current</h3>
+
+          <!-- ISN Lab — featured -->
+          <article class="xp xp--current xp--feature reveal">
+            <div class="xp-when">
+              <span class="status-dot status-dot--current" aria-hidden="true"></span>
+              <span class="xp-date">Jan 2026 — Present</span>
+            </div>
+            <div class="xp-body">
+              <h4 class="xp-org">Integrated Systems Neuroengineering Lab</h4>
+              <p class="xp-role">Lab Member / Undergraduate Researcher · UC San Diego</p>
+
+              <p class="xp-lede">
+                Neuromorphic hardware runs spiking neural networks directly in silicon — here, on
+                FPGA-based systems. I work on the software side of that stack: making sure what we
+                simulate matches what the hardware actually does, and finding out why when it doesn't.
+              </p>
+
+              <p class="xp-pub">
+                <span class="xp-pub-label">Co-author, forthcoming</span>
+                <cite>HiAER-Spike: Hardware Implementation of Cortical-Scale Spiking Neural Networks with Biologically Realistic Dynamics, On-Chip Learning and Hierarchical Spike Routing</cite>
+              </p>
+
+              <ol class="streams">
+                <li>
+                  <h5>Bit-accurate simulation</h5>
+                  <p>Engineered a software simulator that reproduces the FPGA hardware bit for bit. Working directly with hardware engineers, I reverse-engineered undocumented RTL noise-generation logic — the PRBS shift and sign mechanisms — to close a measured accuracy gap between simulator and silicon.</p>
+                </li>
+                <li>
+                  <h5>Hardware/software debugging</h5>
+                  <p>Root-caused integration bugs across a multicore neuromorphic architecture, including a spike-readback failure and a cross-core execution fault. The minimal reproducible test cases I wrote were adopted by the hardware team for RTL debugging.</p>
+                </li>
+                <li>
+                  <h5>Pipeline performance</h5>
+                  <p>Replaced string-based bit encoding in core data-pipeline functions with direct integer bit-shifting, improving throughput for large-scale network compilation while preserving bit-exact output, verified by automated regression tests.</p>
+                </li>
+                <li>
+                  <h5>Multicore partitioning</h5>
+                  <p>Located, integrated, and validated a METIS-based graph-partitioning algorithm in the team's codebase, enabling automatic distribution of neurons across cores.</p>
+                </li>
+                <li>
+                  <h5>Documentation</h5>
+                  <p>Wrote a getting-started guide and hardware/software test procedures so new collaborators can ramp up faster.</p>
+                </li>
+              </ol>
+
+              <p class="tags" aria-label="Technologies and concepts">
+                <span>C</span><span>C++</span><span>FPGA</span><span>Neuromorphic computing</span><span>Software simulation</span><span>HW/SW integration</span><span>RTL debugging</span><span>Automated testing</span><span>Graph partitioning</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="xp xp--current reveal">
+            <div class="xp-when">
+              <span class="status-dot status-dot--current" aria-hidden="true"></span>
+              <span class="xp-date">Jan 2026 — Present</span>
+            </div>
+            <div class="xp-body">
+              <h4 class="xp-org">Cognitive Robotics Lab</h4>
+              <p class="xp-role">Undergraduate Research Assistant · UC San Diego</p>
+              <p>
+                Robotics and human–robot interaction research on a socially assistive robot designed
+                for the Qualcomm Museum. I contribute to the robot's prompt engineering and build
+                multimodal interaction pipelines that bring in real-time sentiment analysis, so the
+                robot can adapt its tour narration to visitors' emotional cues.
+              </p>
+              <p class="tags" aria-label="Focus areas">
+                <span>Human–robot interaction</span><span>Prompt engineering</span><span>Multimodal pipelines</span><span>Sentiment analysis</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="xp xp--current xp--compact reveal">
+            <div class="xp-when">
+              <span class="status-dot status-dot--current" aria-hidden="true"></span>
+              <span class="xp-date">Jun 2024 — Present</span>
+            </div>
+            <div class="xp-body">
+              <h4 class="xp-org">Wyzant</h4>
+              <p class="xp-role">Tutor</p>
+              <p>
+                One-on-one tutoring for more than 20 students in AP Biology, AP Calculus AB/BC,
+                AP Computer Science A, Cambridge Computer Science, IB Computer Science, and AP Physics
+                1 and 2 — with lesson plans and study materials built around each student's learning
+                style and goals.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- ---------- Completed ---------- -->
+        <div class="xp-group">
+          <h3 class="xp-group-label reveal">Completed</h3>
+
+          <article class="xp xp--past xp--major reveal">
+            <div class="xp-when">
+              <span class="status-dot status-dot--past" aria-hidden="true"></span>
+              <span class="xp-date">Jun — Aug 2026</span>
+            </div>
+            <div class="xp-body">
+              <h4 class="xp-org">CourtAvenue</h4>
+              <p class="xp-role">AI and Automation Intern</p>
+              <p>
+                Designed and deployed scalable automation pipelines and AI features for enterprise
+                clients, including Kia and Boston Dynamics.
+              </p>
+              <ul class="points">
+                <li><strong>Kia</strong> — developed intelligent, automated solutions for Kia showrooms to streamline digital operations and improve interactive customer experiences.</li>
+                <li><strong>Boston Dynamics</strong> — translated complex technical constraints into robust software architectures, with a focus on reliable, high-fidelity automation.</li>
+              </ul>
+              <p class="tags" aria-label="Focus areas">
+                <span>AI features</span><span>Automation pipelines</span><span>Enterprise workflows</span><span>Software architecture</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="xp xp--past reveal">
+            <div class="xp-when">
+              <span class="status-dot status-dot--past" aria-hidden="true"></span>
+              <span class="xp-date">Jul 2025 — Feb 2026</span>
+            </div>
+            <div class="xp-body">
+              <h4 class="xp-org">Kynos.ai</h4>
+              <p class="xp-role">AI Application Developer</p>
+              <p>
+                Built AI-powered automation to replace manual business processes. My main project was
+                an intelligent appointment-management system: voice AI agents connected to n8n
+                workflows and Google Calendar, letting customers book, cancel, and reschedule through
+                natural conversation. The system was deployed in some Sola Salons.
+              </p>
+              <p class="tags" aria-label="Technologies">
+                <span>n8n</span><span>ElevenLabs</span><span>Google Calendar</span><span>Workflow automation</span><span>Conversational AI</span>
+              </p>
+            </div>
+          </article>
+
+          <article class="xp xp--past xp--major reveal">
+            <div class="xp-when">
+              <span class="status-dot status-dot--past" aria-hidden="true"></span>
+              <span class="xp-date">Jun — Aug 2023</span>
+            </div>
+            <div class="xp-body">
+              <h4 class="xp-org">Boeing</h4>
+              <p class="xp-role">Computer Science Intern</p>
+              <p>
+                Built an enterprise-grade automated data-validation solution for Boeing's customer
+                portal, replacing error-prone manual checks with JSON Schema validation. I built it as
+                a Node.js application with automated unit tests, containerized it with Docker, and set
+                up CI/CD through GitHub Actions. The framework was implemented in Pulse, a
+                Boeing-owned web platform.
+              </p>
+              <p class="tags" aria-label="Technologies">
+                <span>JavaScript</span><span>Node.js</span><span>AJV</span><span>JSON Schema</span><span>Docker</span><span>GitHub Actions</span><span>CI/CD</span><span>Automated testing</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================== RESEARCH ============================== -->
+    <section class="section section--night" id="research" data-section="experience" aria-labelledby="research-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">03</span>Research &amp; affiliations</p>
+          <h2 class="section-title" id="research-title">Brain-inspired hardware, and robots that read the room.</h2>
+        </header>
+
+        <div class="research-grid">
+          <article class="research-item research-item--neuro reveal">
+            <figure class="media media--night route-fig">
+              <div class="media-frame" style="--ar: 16 / 10">
+                <canvas class="route-canvas" role="img" aria-label="Animated illustration: spikes travel between neuromorphic cores through a two-level router tree."></canvas>
+              </div>
+              <figcaption class="fig-cap fig-cap--night">
+                <span>Fig. 1 — Hierarchical spike routing, sketched. Spikes stay inside a core when they can and climb the router tree when they can't. Click a core to fire it. <em>Conceptual illustration, not hardware data.</em></span>
+                <button type="button" class="chip-btn chip-btn--night route-fire">Fire a core</button>
+              </figcaption>
+            </figure>
+            <p class="research-tag">Neuromorphic computing · ISN Lab</p>
+            <h3 class="research-title">Making simulation and silicon agree</h3>
+            <p>
+              My lab work sits where spiking-network models meet FPGA hardware: a bit-accurate
+              simulator, cross-core debugging, and the tooling that maps large networks onto multiple
+              cores. I'm a co-author on the HiAER-Spike paper, which is forthcoming.
+            </p>
+          </article>
+
+          <article class="research-item research-item--thor reveal">
+            <p class="research-tag">Affiliation</p>
+            <h3 class="research-title">The Neuromorphic Commons <span class="research-abbr">(THOR)</span></h3>
+            <p>
+              I'm a member of the UC San Diego THOR team, which takes part in the broader
+              neuromorphic computing community and works with access to the SpiNNaker2 platform. It
+              connects my ISN Lab work to the wider neuromorphic research community.
+            </p>
+            <p class="research-link"><span aria-hidden="true">↳</span> Connected to my ISN Lab research</p>
+          </article>
+
+          <article class="research-item research-item--robot reveal">
+            <figure class="media media--night">
+              <div class="media-frame" style="--ar: 4 / 3">
+                <!-- REPLACE: add  <img src="assets/images/robotics.jpg" alt="...">  here -->
+                <div class="ph" aria-hidden="true">
+                  <span class="ph-label">Robotics project image<br><code>assets/images/robotics.jpg</code></span>
+                </div>
+              </div>
+            </figure>
+            <p class="research-tag">Human–robot interaction · Cognitive Robotics Lab</p>
+            <h3 class="research-title">A museum guide that adapts</h3>
+            <p>
+              A socially assistive robot for the Qualcomm Museum, with multimodal pipelines and
+              real-time sentiment analysis so its tour narration can respond to how visitors are
+              feeling.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================== PROJECTS ============================== -->
+    <section class="section" id="projects" data-section="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="kicker"><span class="kicker-num">04</span>Projects</p>
+            <h2 class="section-title" id="projects-title">What I've built, and how it works.</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter" data-filter="se" aria-pressed="false">Software Engineering</button>
+            <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI &amp; Automation</button>
+            <button type="button" class="filter" data-filter="data" aria-pressed="false">Data Science &amp; Research</button>
+            <button type="button" class="filter" data-filter="graphics" aria-pressed="false">Computer Graphics</button>
+          </div>
+        </header>
+        <p class="sr-only" id="filter-status" aria-live="polite"></p>
+
+        <div class="projects">
+
+          <!-- ---------- Featured 1: Semantic Clustering ---------- -->
+          <article class="project pf" data-cat="se ai data" aria-labelledby="p-semantic">
+            <div class="pf-head reveal">
+              <p class="p-meta"><span class="p-flag">Featured</span> OpenRefine · Group project · Software Engineering / AI / Data</p>
+              <h3 class="pf-title" id="p-semantic">Semantic Clustering</h3>
+              <p class="pf-lede">
+                A new clustering mode for OpenRefine that groups text by what it <em>means</em>,
+                not just how it's spelled.
+              </p>
+            </div>
+
+            <div class="pf-cols reveal">
+              <div>
+                <h4 class="mini-title">The problem</h4>
+                <p>
+                  OpenRefine's traditional clustering compares strings — it's great at catching
+                  typos and formatting differences, but values like "car" and "automobile" share
+                  almost no characters. Semantic clustering finds values that say the same thing in
+                  different words, so messy datasets can be cleaned up by meaning.
+                </p>
+              </div>
+              <div>
+                <h4 class="mini-title">The approach</h4>
+                <p>
+                  As part of a team, I contributed to extending OpenRefine with this feature. Each
+                  value is turned into an embedding by the <code>nomic-embed-text</code> model,
+                  running locally through Ollama. We compare embeddings with cosine similarity and
+                  build a hierarchical clustering, represented as a binary merge tree, that users
+                  slice with a similarity threshold to control how coarse or fine the groups are.
+                </p>
+              </div>
+            </div>
+
+            <ol class="pipeline reveal" aria-label="Semantic clustering pipeline">
+              <li><span class="pipe-n">01</span><span class="pipe-t">Values</span><span class="pipe-d">Text cells from a column</span></li>
+              <li><span class="pipe-n">02</span><span class="pipe-t">Embed</span><span class="pipe-d"><code>nomic-embed-text</code> via Ollama, local</span></li>
+              <li><span class="pipe-n">03</span><span class="pipe-t">Compare</span><span class="pipe-d">Cosine similarity between vectors</span></li>
+              <li><span class="pipe-n">04</span><span class="pipe-t">Merge</span><span class="pipe-d">Hierarchical clustering as a binary merge tree</span></li>
+              <li><span class="pipe-n">05</span><span class="pipe-t">Cut</span><span class="pipe-d">Threshold → <code>cluster_id</code>, <code>cluster_label</code></span></li>
+            </ol>
+
+            <div class="pf-split reveal">
+              <figure class="demo cluster-demo">
+                <div class="demo-bar">
+                  <span class="demo-tag">Interactive</span>
+                  <label for="sim-threshold">Similarity threshold</label>
+                  <output id="sim-out" for="sim-threshold">0.80</output>
+                </div>
+                <input class="range" type="range" id="sim-threshold" min="0.2" max="0.98" step="0.01" value="0.80">
+                <svg class="dendro" role="img" aria-label="Merge tree of nine example values, cut at the chosen similarity threshold"></svg>
+                <ul class="cluster-out" aria-live="polite"></ul>
+                <figcaption class="fig-cap">
+                  Fig. 2 — Drag the threshold (or the tree) to cut the merge tree: higher means tighter groups.
+                  <em>Toy example. Similarities are hand-set for illustration; in the feature they come from <code>nomic-embed-text</code> embeddings.</em>
+                </figcaption>
+              </figure>
+              <div>
+                <h4 class="mini-title">Making it production-shaped</h4>
+                <ul class="points">
+                  <li>Embedding and clustering run in background workers, so heavy jobs don't block the UI.</li>
+                  <li>Job management exposed through REST endpoints, with progress tracking and cancellation.</li>
+                  <li>Safeguards for processing limits and session management.</li>
+                  <li>Results come back as <code>cluster_id</code> and <code>cluster_label</code>, ready to use in the rest of the workflow.</li>
+                  <li>Covered by automated tests.</li>
+                </ul>
+                <p class="tags" aria-label="Technologies">
+                  <span>Java</span><span>JavaScript</span><span>Ollama</span><span>NLP</span><span>Embeddings</span><span>Cosine similarity</span><span>Hierarchical clustering</span><span>REST APIs</span><span>Automated testing</span>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- Featured 2: 3D Character ---------- -->
+          <article class="project pf pf--night" data-cat="graphics" aria-labelledby="p-graphics">
+            <div class="pf-night-inner">
+              <div class="pf-head reveal">
+                <p class="p-meta"><span class="p-flag">Featured</span> Computer Graphics · Team of two</p>
+                <h3 class="pf-title" id="p-graphics">A cel-shaded character, built from code</h3>
+                <p class="pf-lede">
+                  A 3D character inspired by Elmo, built in C++ and OpenGL from procedural geometry,
+                  transformations, and custom shading.
+                </p>
+              </div>
+
+              <div class="gallery reveal">
+                <figure class="media media--night gallery-main">
+                  <div class="media-frame" style="--ar: 16 / 10">
+                    <!-- REPLACE: add  <img src="assets/images/graphics-final-render.png" alt="Final rendered scene">  here -->
+                    <div class="ph" aria-hidden="true">
+                      <span class="ph-label">Final render — full scene<br><code>assets/images/graphics-final-render.png</code></span>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="media media--night">
+                  <div class="media-frame" style="--ar: 4 / 3">
+                    <!-- REPLACE: add  <img src="assets/images/graphics-shading.png" alt="Cel shading and outline detail">  here -->
+                    <div class="ph" aria-hidden="true">
+                      <span class="ph-label">Shading &amp; outline detail<br><code>assets/images/graphics-shading.png</code></span>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="media media--night">
+                  <div class="media-frame" style="--ar: 4 / 3">
+                    <!-- REPLACE: add  <img src="assets/images/graphics-head-tilt.png" alt="Head-tilt animation frame">  here -->
+                    <div class="ph" aria-hidden="true">
+                      <span class="ph-label">Head-tilt animation<br><code>assets/images/graphics-head-tilt.png</code></span>
+                    </div>
+                  </div>
+                </figure>
+              </div>
+
+              <div class="cel-demo reveal">
+                <figure class="cel-stage">
+                  <canvas class="cel-canvas" role="img" aria-label="Interactive cel-shaded spheres with inverted-hull outlines. The light follows your cursor."></canvas>
+                </figure>
+                <div class="cel-side">
+                  <p class="demo-tag">Interactive</p>
+                  <h4 class="cel-title">Cel shading &amp; the inverted hull, live</h4>
+                  <p>
+                    Move your cursor over the scene, or tap it, to move the light. Cel shading snaps
+                    smooth lighting into a few flat bands. The outline is the inverted-hull trick: each
+                    shape is drawn again slightly larger, back faces only, in a solid color, so just a
+                    thin contour shows around it.
+                  </p>
+                  <fieldset class="seg">
+                    <legend>Shading</legend>
+                    <label><input type="radio" name="cel-bands" value="2"> 2 bands</label>
+                    <label><input type="radio" name="cel-bands" value="3" checked> 3 bands</label>
+                    <label><input type="radio" name="cel-bands" value="4"> 4 bands</label>
+                    <label><input type="radio" name="cel-bands" value="0"> Smooth</label>
+                  </fieldset>
+                  <label class="toggle"><input type="checkbox" class="cel-outline" checked> Inverted-hull outline</label>
+                  <p class="fig-cap">Fig. 3 — A tiny software renderer written for this page to show the techniques. <em>Not a render from the project; those go in the gallery above.</em></p>
+                </div>
+              </div>
+
+              <div class="pf-cols reveal">
+                <div>
+                  <h4 class="mini-title">My part: the character</h4>
+                  <ul class="points">
+                    <li>Procedural geometry for the character</li>
+                    <li>3D transformations and symmetry</li>
+                    <li>Surface normals for lighting</li>
+                    <li>Cel shading</li>
+                    <li>Inverted-hull contour outlines</li>
+                    <li>Head-tilt animation, facial-feature alignment, and animation validation</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="mini-title">Team</h4>
+                  <p>
+                    My teammate built the fire background, which we integrated into the final scene
+                    alongside the character.
+                  </p>
+                  <p class="tags tags--night" aria-label="Technologies">
+                    <span>C++</span><span>OpenGL</span><span>3D modeling</span><span>Transformations</span><span>Shading</span><span>Animation</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- Boeing ---------- -->
+          <article class="project pw reveal" data-cat="se" aria-labelledby="p-boeing">
+            <div class="pw-text">
+              <p class="p-meta">Boeing · Internship project · Software Engineering</p>
+              <h3 class="pw-title" id="p-boeing">Enterprise Data Validation Framework</h3>
+              <p>
+                A reusable JSON Schema validation system for Boeing's customer-facing web platform.
+                Data is checked against schemas with AJV before it causes problems downstream,
+                cutting down on inconsistencies and manual validation work.
+              </p>
+              <p>
+                I built it as a Node.js application with automated unit tests, packaged it with
+                Docker, and wired it into GitHub Actions for continuous integration and deployment.
+                It was delivered into Pulse, Boeing's portal, as a validation framework other services
+                can reuse.
+              </p>
+              <p class="tags" aria-label="Technologies">
+                <span>Node.js</span><span>JavaScript</span><span>AJV</span><span>JSON Schema</span><span>Docker</span><span>GitHub Actions</span>
+              </p>
+            </div>
+            <div class="pw-visual">
+              <ol class="flow" aria-label="Validation and delivery flow">
+                <li><span>JSON Schema</span><small>Define the contract</small></li>
+                <li><span>AJV</span><small>Validate incoming data</small></li>
+                <li><span>Unit tests</span><small>Automated coverage</small></li>
+                <li><span>Docker</span><small>Containerized build</small></li>
+                <li><span>GitHub Actions</span><small>CI/CD pipeline</small></li>
+                <li><span>Pulse</span><small>Delivered to production</small></li>
+              </ol>
+              <div class="demo validator">
+                <div class="demo-bar">
+                  <span class="demo-tag">Interactive</span>
+                  <span class="demo-bar-title">Schema validation, live</span>
+                  <span class="demo-bar-actions">
+                    <button type="button" class="chip-btn" data-example="bad">Broken example</button>
+                    <button type="button" class="chip-btn" data-example="good">Valid example</button>
+                  </span>
+                </div>
+                <div class="validator-grid">
+                  <div>
+                    <p class="v-label">Schema</p>
+                    <pre class="v-code"><code class="v-schema"></code></pre>
+                  </div>
+                  <div>
+                    <label class="v-label" for="v-input">Data — edit me</label>
+                    <textarea id="v-input" class="v-input" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+                  </div>
+                </div>
+                <output class="v-result" for="v-input" aria-live="polite"></output>
+                <p class="fig-cap">Fig. 4 — A toy schema checked by a tiny validator written for this page, with AJV-style error messages. <em>Not Boeing data or code.</em></p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- Smaller projects ---------- -->
+          <div class="pgrid">
+
+            <article class="project ps ps--wide reveal" data-cat="se data" aria-labelledby="p-translate">
+              <p class="p-meta">OpenRefine · Group project</p>
+              <h3 class="ps-title" id="p-translate">Column Translation</h3>
+              <div class="langs" aria-hidden="true">
+                <span>EN</span><span class="langs-arrow">⇄</span><span>ES</span><span class="langs-arrow">⇄</span><span>简体中文</span>
+              </div>
+              <p>
+                A Translate Column workflow for OpenRefine, powered by LibreTranslate. It supports
+                English, Spanish, and Simplified Chinese, detects the language of each cell so
+                mixed-language columns work, and leaves blank, null, and non-text values untouched.
+                Covered by backend and Cypress tests.
+              </p>
+              <p class="tags" aria-label="Technologies"><span>Java</span><span>JavaScript</span><span>REST APIs</span><span>LibreTranslate</span><span>Cypress</span></p>
+            </article>
+
+            <article class="project ps reveal" data-cat="se" aria-labelledby="p-initials">
+              <p class="p-meta">OpenRefine · Contribution</p>
+              <h3 class="ps-title" id="p-initials">Initials Function</h3>
+              <pre class="code" aria-label="Function signature"><code><span class="code-k">GREL</span> initials(s)</code></pre>
+              <p>
+                A new GREL function that extracts initials from a string, integrated into OpenRefine's
+                expression language. It uses <code>Locale.ROOT</code> so results don't change with the
+                user's locale, and comes with unit tests and documentation.
+              </p>
+              <p class="tags" aria-label="Technologies"><span>Java</span><span>JUnit</span><span>OpenRefine</span></p>
+            </article>
+
+            <article class="project ps reveal" data-cat="ai" aria-labelledby="p-voice">
+              <p class="p-meta">Kynos.ai · Deployed in some Sola Salons</p>
+              <h3 class="ps-title" id="p-voice">Voice AI Appointment Automation</h3>
+              <ol class="mini-flow" aria-label="System flow">
+                <li>Caller</li><li>Voice agent</li><li>n8n</li><li>Google Calendar</li>
+              </ol>
+              <p>
+                Customers book, cancel, and reschedule appointments by talking to a voice agent.
+                Structured details pulled from the conversation feed n8n workflows that update
+                Google Calendar, taking manual scheduling off staff's hands.
+              </p>
+              <p class="tags" aria-label="Technologies"><span>n8n</span><span>ElevenLabs</span><span>Google Calendar</span><span>Workflow automation</span><span>Conversational AI</span></p>
+            </article>
+
+            <article class="project ps ps--wide ps--chess reveal" data-cat="se" aria-labelledby="p-chess">
+              <div class="board" aria-hidden="true"></div>
+              <div>
+                <p class="p-meta">Personal project</p>
+                <h3 class="ps-title" id="p-chess">Chess, in C</h3>
+                <p>
+                  A complete, playable chess game written in C with a graphical board. It handles full
+                  move validation, check and checkmate detection, castling, en passant, and turn-based
+                  play.
+                </p>
+                <p class="tags" aria-label="Technologies"><span>C</span><span>Game logic</span><span>GUI development</span></p>
+              </div>
+            </article>
+
+            <article class="project ps ps--full ps--finance reveal" data-cat="se data" aria-labelledby="p-finance">
+              <div>
+                <p class="p-meta">Personal project · Web</p>
+                <h3 class="ps-title" id="p-finance">Personal Finance Tracker</h3>
+                <p>
+                  A responsive web app for tracking spending, with real-time calculations, category
+                  filters, and Chart.js visualizations of where money goes. Data is saved with the
+                  localStorage API, so it's still there next session without a backend.
+                </p>
+                <p class="tags" aria-label="Technologies"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span><span>Chart.js</span></p>
+              </div>
+              <figure class="media">
+                <div class="media-frame" style="--ar: 16 / 10">
+                  <!-- REPLACE: add  <img src="assets/images/finance-tracker.png" alt="Personal Finance Tracker dashboard">  here -->
+                  <div class="ph" aria-hidden="true">
+                    <span class="ph-label">App screenshot<br><code>assets/images/finance-tracker.png</code></span>
+                  </div>
+                </div>
+              </figure>
+            </article>
+
+          </div>
+          <p class="filter-empty" hidden>No projects in this category yet.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================ SKILLS ================================ -->
+    <section class="section section--tint" id="skills" data-section="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">05</span>Skills</p>
+          <h2 class="section-title" id="skills-title">What I work with.</h2>
+        </header>
+
+        <div class="skills">
+          <div class="skill-col reveal">
+            <h3 class="mini-title">Languages</h3>
+            <ul class="lang-list">
+              <li><span class="lang">Java</span><span class="lang-note">OpenRefine</span></li>
+              <li><span class="lang">C++</span><span class="lang-note">Graphics, ISN Lab</span></li>
+              <li><span class="lang">C</span><span class="lang-note">ISN Lab, Chess</span></li>
+              <li><span class="lang">Python</span><span class="lang-note">PyTorch, NumPy</span></li>
+              <li><span class="lang">JavaScript</span><span class="lang-note">Boeing, Web</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-col reveal">
+            <h3 class="mini-title">Frameworks, libraries &amp; tools</h3>
+            <ul class="tool-list">
+              <li>PyTorch</li><li>NumPy</li><li>Node.js</li><li>AJV</li><li>Docker</li><li>Git</li>
+              <li>GitHub</li><li>GitHub Actions</li><li>n8n</li><li>Ollama</li><li>Chart.js</li>
+            </ul>
+          </div>
+
+          <div class="skill-col skill-col--areas reveal">
+            <h3 class="mini-title">Technical areas</h3>
+            <ul class="area-list">
+              <li>Data structures &amp; algorithms</li>
+              <li>Software engineering</li>
+              <li>Machine learning</li>
+              <li>Data science &amp; analysis</li>
+              <li>Embedded systems</li>
+              <li>Neuromorphic computing</li>
+              <li>FPGA development</li>
+              <li>Hardware/software integration</li>
+              <li>REST APIs</li>
+              <li>CI/CD</li>
+              <li>Automated testing</li>
+              <li>Computer graphics</li>
+              <li>Robotics</li>
+              <li>Workflow automation</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="pro-skills reveal">
+          <span class="mini-title">Also</span>
+          Technical problem-solving <span aria-hidden="true">/</span>
+          Collaboration <span aria-hidden="true">/</span>
+          Research <span aria-hidden="true">/</span>
+          Communication <span aria-hidden="true">/</span>
+          Project management <span aria-hidden="true">/</span>
+          Agile development
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ============================== LEADERSHIP ============================= -->
+    <section class="section" id="leadership" data-section="leadership" aria-labelledby="leadership-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">06</span>Leadership &amp; community</p>
+          <h2 class="section-title" id="leadership-title">Building community, too.</h2>
+        </header>
+
+        <article class="story reveal" aria-labelledby="l-stem">
+          <figure class="media story-media">
+            <div class="media-frame" style="--ar: 4 / 5">
+              <!-- REPLACE: add  <img src="assets/images/stempower-workshop.jpg" alt="...">  here -->
+              <div class="ph" aria-hidden="true">
+                <span class="ph-label">Workshop photo<br><code>assets/images/stempower-workshop.jpg</code></span>
+              </div>
+            </div>
+          </figure>
+          <div class="story-text">
+            <p class="story-role">Founder</p>
+            <h3 class="story-title" id="l-stem">IrvineSTEMPower4Girls</h3>
+            <p class="story-lede">
+              I started IrvineSTEMPower4Girls to introduce girls and underrepresented students to
+              STEM, and to build a community around that first step.
+            </p>
+            <p>
+              The initiative organizes educational workshops and opportunities. Sessions have reached
+              roughly 20 to 40 participants each, including international attendees.
+            </p>
+            <dl class="figures">
+              <div><dt>20–40</dt><dd>participants per workshop session, including international attendees</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="story story--flip reveal" aria-labelledby="l-jewelry">
+          <figure class="media story-media">
+            <div class="media-frame" style="--ar: 1 / 1">
+              <!-- REPLACE: add  <img src="assets/images/jewelry.jpg" alt="...">  here -->
+              <div class="ph" aria-hidden="true">
+                <span class="ph-label">Jewelry photo<br><code>assets/images/jewelry.jpg</code></span>
+              </div>
+            </div>
+          </figure>
+          <div class="story-text">
+            <p class="story-role">Co-founder, with my sister</p>
+            <h3 class="story-title" id="l-jewelry">Jewelry, for a cause</h3>
+            <p class="story-lede">
+              My sister and I co-founded and run a jewelry business — and we use it to give back.
+            </p>
+            <p>
+              Through the business, we've donated more than $1,000 toward Down syndrome research. Our
+              work was recognized with a mayoral proclamation for National Down Syndrome Day. It's
+              personally meaningful to me, and a reminder that what you build matters most when
+              it's for someone.
+            </p>
+            <dl class="figures">
+              <div><dt>$1,000+</dt><dd>donated toward Down syndrome research</dd></div>
+              <div><dt>Mayoral</dt><dd>proclamation, National Down Syndrome Day</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <div class="orgs reveal">
+          <h3 class="mini-title">Student organizations</h3>
+          <ul class="org-list">
+            <li><span>Society of Women Engineers</span><span class="org-years">2024 — 2026</span></li>
+            <li><span>Triton Software Engineering</span><span class="org-years">2025 — 2026</span></li>
+            <li><span>IEEE</span><span class="org-years">2025 — 2026</span></li>
+            <li><span>Scotty's Launch Squad</span><span class="org-years">2024 — 2025</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================ CONTACT =============================== -->
+    <section class="section contact" id="contact" data-section="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <header class="reveal">
+          <p class="kicker"><span class="kicker-num">07</span>Contact</p>
+          <h2 class="contact-title" id="contact-title">Let's <em>connect.</em></h2>
+          <p class="contact-lede">
+            I'm always interested in connecting with people working on software engineering,
+            intelligent systems, research, and emerging technology.
+          </p>
+        </header>
+
+        <ul class="contact-links reveal">
+          <li><a data-profile="email"><span class="cl-label">Email</span><span class="cl-value" data-profile-text="email">Placeholder</span><span class="cl-arrow" aria-hidden="true">→</span></a></li>
+          <li><a data-profile="linkedin" target="_blank" rel="noopener"><span class="cl-label">LinkedIn</span><span class="cl-value" data-profile-text="linkedin">Placeholder</span><span class="cl-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a data-profile="github" href="https://github.com/panditpriya2006" target="_blank" rel="noopener"><span class="cl-label">GitHub</span><span class="cl-value" data-profile-text="github">github.com/panditpriya2006</span><span class="cl-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="assets/documents/Priya_Pandit_Resume.pdf" target="_blank" rel="noopener"><span class="cl-label">Resume</span><span class="cl-value">PDF</span><span class="cl-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-year>2026</span> Priya Pandit</p>
+      <p class="footer-note">HTML, CSS &amp; vanilla JavaScript · Hosted on GitHub Pages</p>
+      <a href="#home" class="footer-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
