@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img"><title>Illustration: a museum guide robot adapting its narration to visitor cues</title><style>text{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;letter-spacing:.08em}</style>
+<rect width="800" height="600" fill="#272C26"/>
+<line x1="0" y1="505" x2="800" y2="505" stroke="#3B4237" stroke-width="2"/>
+<rect x="70" y="84" width="150" height="112" fill="#30362E" stroke="#3B4237" stroke-width="2"/>
+<circle cx="125" cy="140" r="26" fill="none" stroke="#3B4237" stroke-width="2"/><path d="M150 170 l26 -40 l22 40 z" fill="#3B4237"/>
+<rect x="585" y="74" width="150" height="120" fill="#30362E" stroke="#3B4237" stroke-width="2"/>
+<path d="M600 170 q30 -60 60 -20 t60 -10" fill="none" stroke="#3B4237" stroke-width="2"/>
+<line x1="145" y1="196" x2="145" y2="505" stroke="#3B4237" stroke-dasharray="2 6"/>
+<!-- robot -->
+<rect x="242" y="440" width="116" height="52" rx="22" fill="#30362E" stroke="#A8B2A0" stroke-width="2"/>
+<circle cx="268" cy="494" r="11" fill="#272C26" stroke="#A8B2A0" stroke-width="2"/><circle cx="332" cy="494" r="11" fill="#272C26" stroke="#A8B2A0" stroke-width="2"/>
+<rect x="254" y="326" width="92" height="122" rx="38" fill="#30362E" stroke="#A8B2A0" stroke-width="2"/>
+<circle cx="300" cy="384" r="9" fill="#A9C09B"/><circle cx="300" cy="384" r="16" fill="none" stroke="#A9C09B" stroke-width="1.5" opacity=".5"/>
+<path d="M256 352 q-34 18 -30 62" fill="none" stroke="#A8B2A0" stroke-width="2" stroke-linecap="round"/>
+<path d="M344 352 q40 -6 54 -40" fill="none" stroke="#A8B2A0" stroke-width="2" stroke-linecap="round"/>
+<rect x="292" y="308" width="16" height="20" fill="#30362E" stroke="#A8B2A0" stroke-width="2"/>
+<rect x="232" y="212" width="136" height="100" rx="40" fill="#30362E" stroke="#E8ECE2" stroke-width="2.5"/>
+<rect x="250" y="232" width="100" height="60" rx="24" fill="#1F231E"/>
+<ellipse cx="282" cy="258" rx="7" ry="9" fill="#A9C09B"/><ellipse cx="318" cy="258" rx="7" ry="9" fill="#A9C09B"/>
+<path d="M286 276 Q300 286 314 276" fill="none" stroke="#A9C09B" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="300" y1="212" x2="300" y2="190" stroke="#E8ECE2" stroke-width="2.5"/><circle cx="300" cy="186" r="6" fill="#A9C09B"/>
+<!-- narration bubble -->
+<path d="M372 150 h170 a18 18 0 0 1 18 18 v48 a18 18 0 0 1 -18 18 h-140 l-34 22 l8 -22 h-4 a18 18 0 0 1 -18 -18 v-48 a18 18 0 0 1 18 -18 z" fill="none" stroke="#A9C09B" stroke-width="2"/>
+<rect x="378" y="172" width="150" height="7" rx="3.5" fill="#A8B2A0" opacity=".75"/>
+<rect x="378" y="190" width="118" height="7" rx="3.5" fill="#A8B2A0" opacity=".75"/>
+<rect x="378" y="208" width="136" height="7" rx="3.5" fill="#A8B2A0" opacity=".75"/>
+<text x="372" y="138" font-size="13" fill="#A8B2A0">ADAPTIVE NARRATION</text>
+<!-- visitor -->
+<circle cx="648" cy="342" r="36" fill="#30362E" stroke="#E8ECE2" stroke-width="2.5"/>
+<path d="M578 505 Q582 398 648 392 Q714 398 718 505" fill="#30362E" stroke="#E8ECE2" stroke-width="2.5"/>
+<text x="648" y="232" font-size="13" fill="#A8B2A0" text-anchor="middle">VISITOR CUES</text>
+<circle cx="598" cy="270" r="27" fill="none" stroke="#A9C09B" stroke-width="1.5" stroke-dasharray="3 4"/><circle cx="598" cy="270" r="20" fill="#30362E" stroke="#A9C09B" stroke-width="2"/><circle cx="591" cy="265" r="2.4" fill="#A9C09B"/><circle cx="605" cy="265" r="2.4" fill="#A9C09B"/><path d="M589 274 Q598 282 607 274" fill="none" stroke="#A9C09B" stroke-width="2" stroke-linecap="round"/><circle cx="648" cy="270" r="20" fill="#30362E" stroke="#A8B2A0" stroke-width="2"/><circle cx="641" cy="265" r="2.4" fill="#A8B2A0"/><circle cx="655" cy="265" r="2.4" fill="#A8B2A0"/><path d="M639 277 H657" fill="none" stroke="#A8B2A0" stroke-width="2" stroke-linecap="round"/><circle cx="698" cy="270" r="20" fill="#30362E" stroke="#A8B2A0" stroke-width="2"/><circle cx="691" cy="265" r="2.4" fill="#A8B2A0"/><circle cx="705" cy="265" r="2.4" fill="#A8B2A0"/><path d="M689 280 Q698 272 707 280" fill="none" stroke="#A8B2A0" stroke-width="2" stroke-linecap="round"/>
+<!-- sentiment loop -->
+<path d="M596 318 C 530 352 460 336 382 292" fill="none" stroke="#A9C09B" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M392 290 l-14 0 l8 12" fill="none" stroke="#A9C09B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="492" y="368" font-size="12" fill="#A9C09B" text-anchor="middle">SENTIMENT → TONE</text>
+<text x="24" y="578" font-size="13" fill="#A8B2A0" opacity=".8" text-anchor="start">ILLUSTRATION</text>
+</svg>

@@ -140,6 +140,16 @@ const PROFILE = {
     reveals.forEach((el) => io.observe(el));
   }
 
+  /* ---- Looping project videos ---------------------------------------------
+     Play only while on screen; with reduced motion, keep the poster frame. */
+  document.querySelectorAll('video[data-autoplay]').forEach((video) => {
+    if (!('IntersectionObserver' in window)) return;
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && !reduceMotion.matches) video.play().catch(() => {});
+      else video.pause();
+    }, { threshold: 0.25 }).observe(video);
+  });
+
   /* ---- Project filters ----------------------------------------------------- */
   const filterButtons = document.querySelectorAll('.filter');
   const projects = document.querySelectorAll('.project[data-cat]');

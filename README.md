@@ -44,12 +44,13 @@ The image is automatically cropped to fill the frame, and it covers the placehol
 | ------------------------------ | --------------------------------------------- |
 | Hero portrait (4:5)            | `assets/images/portrait.jpg`                  |
 | Robotics (4:3)                 | `assets/images/robotics.jpg`                  |
-| Graphics: final render         | `assets/images/graphics-final-render.png`     |
-| Graphics: shading detail (4:3) | `assets/images/graphics-shading.png`          |
-| Graphics: head tilt (4:3)      | `assets/images/graphics-head-tilt.png`        |
 | Finance tracker (16:10)        | `assets/images/finance-tracker.png`           |
 | STEMPower workshop (4:5)       | `assets/images/stempower-workshop.jpg`        |
 | Jewelry (1:1)                  | `assets/images/jewelry.jpg`                   |
+
+The Computer Graphics gallery already uses the real project renders: `assets/video/cel-character-final.mp4`
+(with `cel-character-final.jpg` as its still frame) and the `cel-character-*.jpg` images. Phones get the `*-square.jpg` versions.
+The other slots hold labelled SVG illustrations until you have real photos.
 
 Only use images you're allowed to share. In particular, check before posting screenshots of internal Boeing, CourtAvenue, or lab systems.
 
