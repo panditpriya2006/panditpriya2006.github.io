@@ -12,6 +12,11 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const rootStyle = getComputedStyle(document.documentElement);
   const cssVar = (name, fallback) => rootStyle.getPropertyValue(name).trim() || fallback;
+  /** '#RRGGBB' → [r, g, b] (for per-pixel rendering). */
+  const rgbOf = (name, fallback) => {
+    const hex = cssVar(name, fallback).replace('#', '');
+    return [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  };
 
   /** Runs frame(dt, now) every animation frame, only while `el` is on screen. */
   function whileVisible(el, frame) {
@@ -52,11 +57,11 @@
     const ctx = canvas.getContext('2d');
     const fireBtn = document.querySelector('.route-fire');
     const C = {
-      bg: cssVar('--night-2', '#1D1B17'),
-      line: cssVar('--night-rule', '#34312A'),
-      ink: cssVar('--night-ink', '#EDE7DB'),
-      ink2: cssVar('--night-ink-2', '#A9A294'),
-      accent: cssVar('--night-accent', '#E2704C'),
+      bg: cssVar('--night-2', '#272C26'),
+      line: cssVar('--night-rule', '#3B4237'),
+      ink: cssVar('--night-ink', '#E8ECE2'),
+      ink2: cssVar('--night-ink-2', '#A8B2A0'),
+      accent: cssVar('--night-accent', '#A9C09B'),
     };
     const GROUPS = 4, PER = 4, N = GROUPS * PER;
     let W = 0, H = 0, L = null;
@@ -232,8 +237,11 @@
       [0, 1, 0.92], [6, 7, 0.90], [3, 4, 0.88], [10, 8, 0.84],
       [9, 2, 0.79], [11, 5, 0.68], [13, 14, 0.34], [15, 12, 0.24],
     ];
-    const PALETTE = [cssVar('--accent', '#B23B1B'), '#2F6B66', '#B7862B', '#5B4B8A', '#3F6FA3'];
-    const MUTED = cssVar('--rule-2', '#BFB6A5');
+    const PALETTE = [
+      cssVar('--accent', '#4E6B47'), cssVar('--data-2', '#3D6E80'), cssVar('--data-3', '#8A6330'),
+      cssVar('--data-4', '#6E557A'), cssVar('--data-5', '#3F7366'),
+    ];
+    const MUTED = cssVar('--rule-2', '#A9B49F');
 
     // The viewBox follows the rendered width, so 13px text stays 13px on phones.
     let VB_W, VB_H, X0, X1, pos, elbows, dots, cut, cutLabel;
@@ -362,11 +370,11 @@
     const outlineBox = document.querySelector('.cel-outline');
     const radios = document.querySelectorAll('input[name="cel-bands"]');
 
-    const BG = [237, 231, 219], INK = [23, 22, 15], HIGHLIGHT = [252, 248, 238];
+    const BG = rgbOf('--stage', '#E8ECE2'), INK = rgbOf('--ink', '#22261F'), HIGHLIGHT = rgbOf('--shape-highlight', '#F7F9F3');
     const spheres = [
-      { x: -0.10, y: 0.06, z: 0.00, r: 0.62, c: [202, 66, 42] },
-      { x: 0.47, y: -0.36, z: 0.55, r: 0.22, c: [228, 166, 60] },
-      { x: -0.55, y: -0.47, z: 0.45, r: 0.13, c: [240, 236, 226] },
+      { x: -0.10, y: 0.06, z: 0.00, r: 0.62, c: rgbOf('--shape-1', '#7F9C73') },
+      { x: 0.47, y: -0.36, z: 0.55, r: 0.22, c: rgbOf('--shape-2', '#C49A5B') },
+      { x: -0.55, y: -0.47, z: 0.45, r: 0.13, c: rgbOf('--shape-3', '#EEF1EA') },
     ];
     const HULL = 0.034;
 

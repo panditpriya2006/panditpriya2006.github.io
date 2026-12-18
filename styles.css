@@ -10,25 +10,48 @@
 
 /* 1. Tokens ---------------------------------------------------------------- */
 :root {
-  --paper:      #F4F1EA;
-  --paper-2:    #ECE7DD;
-  --paper-3:    #E3DDD0;
-  --ink:        #17160F;
-  --ink-2:      #45423A;
-  --ink-3:      #6A665D;
-  --rule:       #D6CFC1;
-  --rule-2:     #BFB6A5;
+  /* Palette: sage & charcoal. Every colour on the site comes from here.
+     All text pairings meet WCAG AA (4.5:1) or better. */
 
-  --accent:     #B23B1B;   /* vermilion — the one "signal" colour */
-  --accent-ink: #8F2D13;
+  /* Light surfaces (page backgrounds, from lightest to darkest tint) */
+  --paper:      #EEF1EA;
+  --paper-2:    #E3E8DE;   /* tinted sections, demo panels */
+  --paper-3:    #D5DCCD;   /* placeholders on tinted sections */
 
-  --night:      #14130F;
-  --night-2:    #1D1B17;
-  --night-3:    #26241F;
-  --night-ink:  #EDE7DB;
-  --night-ink-2:#A9A294;
-  --night-rule: #34312A;
-  --night-accent:#E2704C;
+  /* Charcoal text */
+  --ink:        #22261F;   /* headings, primary text, solid buttons */
+  --ink-2:      #454B42;   /* body copy */
+  --ink-3:      #565D52;   /* meta labels, captions */
+
+  /* Lines */
+  --rule:       #CBD3C2;   /* hairlines */
+  --rule-2:     #A9B49F;   /* stronger lines, button outlines */
+
+  /* Accent: deep sage (links, highlights, active states) */
+  --accent:     #4E6B47;
+  --accent-ink: #3B5235;   /* accent text that needs extra contrast */
+
+  /* Charcoal sections (research, graphics project, contact, footer) */
+  --night:      #1F231E;
+  --night-2:    #272C26;
+  --night-3:    #30362E;
+  --night-ink:  #E8ECE2;
+  --night-ink-2:#A8B2A0;
+  --night-rule: #3B4237;
+  --night-accent:#A9C09B;  /* light sage */
+
+  /* Status & figures */
+  --ok:         #2E6A4A;   /* "valid" messages */
+  --stage:      #E8ECE2;   /* background of the cel-shading renderer */
+  --data-1:     var(--accent);  /* Fig. 2 cluster colours */
+  --data-2:     #3D6E80;
+  --data-3:     #8A6330;
+  --data-4:     #6E557A;
+  --data-5:     #3F7366;
+  --shape-1:    #7F9C73;   /* Fig. 3 sphere colours */
+  --shape-2:    #C49A5B;
+  --shape-3:    #EEF1EA;
+  --shape-highlight: #F7F9F3;
 
   --serif: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --sans:  "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -1171,7 +1194,7 @@ code {
   align-items: center;
   margin-bottom: clamp(56px, 7vw, 88px);
 }
-.cel-stage { position: relative; margin: 0; aspect-ratio: 4 / 3; background: #EDE7DB; }
+.cel-stage { position: relative; margin: 0; aspect-ratio: 4 / 3; background: var(--stage); }
 .cel-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: crosshair; }
 .cel-side .demo-tag { color: var(--night-accent); margin-bottom: 10px; }
 .cel-title {
@@ -1248,7 +1271,7 @@ code {
 }
 .v-input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
 .v-result { display: block; margin-top: 14px; font-family: var(--mono); font-size: 12.5px; line-height: 1.6; }
-.v-result .v-ok { color: #2F6B4F; }
+.v-result .v-ok { color: var(--ok); }
 .v-result .v-bad { color: var(--accent-ink); }
 .v-result ul li { position: relative; padding-left: 18px; color: var(--accent-ink); }
 .v-result ul li::before { content: "✕"; position: absolute; left: 0; }

@@ -175,8 +175,8 @@ const PROFILE = {
   if (canvas && canvas.getContext) {
     const ctx = canvas.getContext('2d');
     const css = getComputedStyle(document.documentElement);
-    const INK = css.getPropertyValue('--ink').trim() || '#17160F';
-    const ACCENT = css.getPropertyValue('--accent').trim() || '#B23B1B';
+    const INK = css.getPropertyValue('--ink').trim() || '#22261F';
+    const ACCENT = css.getPropertyValue('--accent').trim() || '#4E6B47';
     const SPEED = 46;          // px per second
     const BASE_RATE = 0.55;    // spikes per second per neuron
 
@@ -236,15 +236,18 @@ const PROFILE = {
 
       neurons.forEach((n, i) => {
         n.refractory = Math.max(0, n.refractory - dt);
-        let rate = n.rate;
-        if (pointer) {
-          const cy = (i + 0.5) * rowH;
-          const d = Math.abs(cy - pointer.y) / rowH;
-          rate += 7 * Math.exp(-(d * d) / 6);
+        if (Math.random() < n.rate * dt) fire(n, false);
+        // The pointer stimulates nearby neurons: they fire right under the
+        // cursor (in the accent colour), so the response is visible where you move.
+        if (pointer && pointer.x > 0 && pointer.x < W) {
+          const d = Math.abs((i + 0.5) * rowH - pointer.y) / rowH;
+          const drive = 16 * Math.exp(-(d * d) / 5);
+          if (Math.random() < drive * dt) {
+            n.spikes.push({ x: pointer.x + (Math.random() - 0.5) * 18, hot: true });
+          }
         }
-        if (Math.random() < rate * dt) fire(n, false);
         for (const s of n.spikes) s.x -= dx;
-        while (n.spikes.length && n.spikes[0].x < -2) n.spikes.shift();
+        n.spikes = n.spikes.filter((s) => s.x > -2);
       });
     };
 
@@ -304,9 +307,27 @@ const PROFILE = {
       }, 120);
     });
 
+    // With "reduce motion" on, nothing scrolls; spikes still appear in place
+    // under the cursor so the figure responds without moving.
+    let stillQueued = false;
+    const stimulateStill = () => {
+      stillQueued = false;
+      if (!pointer) return;
+      neurons.forEach((n, i) => {
+        const d = Math.abs((i + 0.5) * rowH - pointer.y) / rowH;
+        if (Math.random() < 0.9 * Math.exp(-(d * d) / 5)) {
+          n.spikes.push({ x: pointer.x + (Math.random() - 0.5) * 18, hot: true });
+          const hot = n.spikes.filter((s) => s.hot);
+          if (hot.length > 14) n.spikes.splice(n.spikes.indexOf(hot[0]), 1);
+        }
+      });
+      draw();
+    };
+
     const setPointer = (e) => {
       const r = canvas.getBoundingClientRect();
       pointer = { x: e.clientX - r.left, y: e.clientY - r.top };
+      if (reduceMotion.matches && !stillQueued) { stillQueued = true; requestAnimationFrame(stimulateStill); }
     };
     canvas.addEventListener('pointermove', setPointer);
     canvas.addEventListener('pointerdown', setPointer);
