@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Priya Pandit</title>
+  <meta name="description" content="Projects across software engineering, AI and automation, data science, and computer graphics, with interactive figures.">
+  <meta name="author" content="Priya Pandit">
+  <meta name="theme-color" content="#EEF1EA">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Priya Pandit">
+  <meta property="og:description" content="Projects across software engineering, AI and automation, data science, and computer graphics, with interactive figures.">
+  <meta property="og:url" content="https://panditpriya2006.github.io/projects.html">
+  <link rel="canonical" href="https://panditpriya2006.github.io/projects.html">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+  <script src="demos.js" defer></script>
+</head>
+
+<body class="page page--projects">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="index.html" aria-label="Priya Pandit — home">
+        <span class="nav-brand-name">Priya Pandit</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html" class="is-active" aria-current="page">Projects</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="leadership.html">Leadership</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-resume"><a href="assets/documents/Priya_Pandit_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" id="projects" data-section="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="kicker"><span class="kicker-num">03</span>Projects</p>
+            <h1 class="section-title" id="projects-title">What I've built, and how it works.</h1>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter" data-filter="se" aria-pressed="false">Software Engineering</button>
+            <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI &amp; Automation</button>
+            <button type="button" class="filter" data-filter="data" aria-pressed="false">Data Science &amp; Research</button>
+            <button type="button" class="filter" data-filter="graphics" aria-pressed="false">Computer Graphics</button>
+          </div>
+        </header>
+        <p class="sr-only" id="filter-status" aria-live="polite"></p>
+
+        <div class="projects">
+
+          <!-- ---------- Featured 1: Semantic Clustering ---------- -->
+          <article class="project pf" data-cat="se ai data" aria-labelledby="p-semantic">
+            <div class="pf-head reveal">
+              <p class="p-meta"><span class="p-flag">Featured</span> OpenRefine · Group project · Software Engineering / AI / Data</p>
+              <h3 class="pf-title" id="p-semantic">Semantic Clustering</h3>
+              <p class="pf-lede">
+                A new clustering mode for OpenRefine that groups text by what it <em>means</em>,
+                not just how it's spelled.
+              </p>
+            </div>
+
+            <div class="pf-cols reveal">
+              <div>
+                <h4 class="mini-title">The problem</h4>
+                <p>
+                  OpenRefine's traditional clustering compares strings — it's great at catching
+                  typos and formatting differences, but values like "car" and "automobile" share
+                  almost no characters. Semantic clustering finds values that say the same thing in
+                  different words, so messy datasets can be cleaned up by meaning.
+                </p>
+              </div>
+              <div>
+                <h4 class="mini-title">The approach</h4>
+                <p>
+                  As part of a team, I contributed to extending OpenRefine with this feature. Each
+                  value is turned into an embedding by the <code>nomic-embed-text</code> model,
+                  running locally through Ollama. We compare embeddings with cosine similarity and
+                  build a hierarchical clustering, represented as a binary merge tree, that users
+                  slice with a similarity threshold to control how coarse or fine the groups are.
+                </p>
+              </div>
+            </div>
+
+            <ol class="pipeline reveal" aria-label="Semantic clustering pipeline">
+              <li><span class="pipe-n">01</span><span class="pipe-t">Values</span><span class="pipe-d">Text cells from a column</span></li>
+              <li><span class="pipe-n">02</span><span class="pipe-t">Embed</span><span class="pipe-d"><code>nomic-embed-text</code> via Ollama, local</span></li>
+              <li><span class="pipe-n">03</span><span class="pipe-t">Compare</span><span class="pipe-d">Cosine similarity between vectors</span></li>
+              <li><span class="pipe-n">04</span><span class="pipe-t">Merge</span><span class="pipe-d">Hierarchical clustering as a binary merge tree</span></li>
+              <li><span class="pipe-n">05</span><span class="pipe-t">Cut</span><span class="pipe-d">Threshold → <code>cluster_id</code>, <code>cluster_label</code></span></li>
+            </ol>
+
+            <div class="pf-split reveal">
+              <figure class="demo cluster-demo">
+                <div class="demo-bar">
+                  <span class="demo-tag">Interactive</span>
+                  <label for="sim-threshold">Similarity threshold</label>
+                  <output id="sim-out" for="sim-threshold">0.80</output>
+                </div>
+                <input class="range" type="range" id="sim-threshold" min="0.2" max="0.98" step="0.01" value="0.80">
+                <svg class="dendro" role="img" aria-label="Merge tree of nine example values, cut at the chosen similarity threshold"></svg>
+                <ul class="cluster-out" aria-live="polite"></ul>
+                <figcaption class="fig-cap">
+                  Fig. 2 — Drag the threshold (or the tree) to cut the merge tree: higher means tighter groups.
+                  <em>Toy example. Similarities are hand-set for illustration; in the feature they come from <code>nomic-embed-text</code> embeddings.</em>
+                </figcaption>
+              </figure>
+              <div>
+                <h4 class="mini-title">Making it production-shaped</h4>
+                <ul class="points">
+                  <li>Embedding and clustering run in background workers, so heavy jobs don't block the UI.</li>
+                  <li>Job management exposed through REST endpoints, with progress tracking and cancellation.</li>
+                  <li>Safeguards for processing limits and session management.</li>
+                  <li>Results come back as <code>cluster_id</code> and <code>cluster_label</code>, ready to use in the rest of the workflow.</li>
+                  <li>Covered by automated tests.</li>
+                </ul>
+                <p class="tags" aria-label="Technologies">
+                  <span>Java</span><span>JavaScript</span><span>Ollama</span><span>NLP</span><span>Embeddings</span><span>Cosine similarity</span><span>Hierarchical clustering</span><span>REST APIs</span><span>Automated testing</span>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- Featured 2: 3D Character ---------- -->
+          <article class="project pf pf--night" data-cat="graphics" aria-labelledby="p-graphics">
+            <div class="pf-night-inner">
+              <div class="pf-head reveal">
+                <p class="p-meta"><span class="p-flag">Featured</span> Computer Graphics · Team of two</p>
+                <h3 class="pf-title" id="p-graphics">A cel-shaded character, built from code</h3>
+                <p class="pf-lede">
+                  A 3D character inspired by Elmo, built in C++ and OpenGL from procedural geometry,
+                  transformations, and custom shading.
+                </p>
+              </div>
+
+              <div class="gallery reveal">
+                <figure class="media media--night gallery-main">
+                  <div class="media-frame" style="--ar: 16 / 10">
+                    <!-- Project render: final animation (plays when visible; still frame with reduced motion) -->
+                    <video src="assets/video/cel-character-final.mp4" poster="assets/images/cel-character-final.jpg" data-autoplay muted loop playsinline preload="metadata" width="640" height="480" aria-label="Final animation from the project: the cel-shaded, Elmo-inspired character with outlines, arms raised in front of the fire background"></video>
+                    <div class="ph" aria-hidden="true">
+                      <span class="ph-label">Final render — full scene<br><code>assets/images/graphics-final-render.png</code></span>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="media media--night">
+                  <div class="media-frame" style="--ar: 4 / 3">
+                    <!-- Project renders: three-quarter view without / with outlines -->
+                    <picture>
+                      <source media="(max-width: 680px)" srcset="assets/images/cel-character-outline-square.jpg">
+                      <img src="assets/images/cel-character-outline.jpg" alt="Project renders of the character in three-quarter view, without and with inverted-hull outlines" width="1280" height="800" loading="lazy" decoding="async" style="position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover">
+                    </picture>
+                    <div class="ph" aria-hidden="true">
+                      <span class="ph-label">Shading &amp; outline detail<br><code>assets/images/graphics-shading.png</code></span>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="media media--night">
+                  <div class="media-frame" style="--ar: 4 / 3">
+                    <!-- Project renders: head-tilt animation at t = 1 s and t = 3 s -->
+                    <picture>
+                      <source media="(max-width: 680px)" srcset="assets/images/cel-character-head-tilt-square.jpg">
+                      <img src="assets/images/cel-character-head-tilt.jpg" alt="Project renders of the head-tilt animation at 1 and 3 seconds; the head turns while the body stays still" width="1280" height="800" loading="lazy" decoding="async" style="position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover">
+                    </picture>
+                    <div class="ph" aria-hidden="true">
+                      <span class="ph-label">Head-tilt animation<br><code>assets/images/graphics-head-tilt.png</code></span>
+                    </div>
+                  </div>
+                </figure>
+              </div>
+
+              <div class="cel-demo reveal">
+                <figure class="cel-stage">
+                  <canvas class="cel-canvas" role="img" aria-label="Interactive cel-shaded spheres with inverted-hull outlines. The light follows your cursor."></canvas>
+                </figure>
+                <div class="cel-side">
+                  <p class="demo-tag">Interactive</p>
+                  <h4 class="cel-title">Cel shading &amp; the inverted hull, live</h4>
+                  <p>
+                    Move your cursor over the scene, or tap it, to move the light. Cel shading snaps
+                    smooth lighting into a few flat bands. The outline is the inverted-hull trick: each
+                    shape is drawn again slightly larger, back faces only, in a solid color, so just a
+                    thin contour shows around it.
+                  </p>
+                  <fieldset class="seg">
+                    <legend>Shading</legend>
+                    <label><input type="radio" name="cel-bands" value="2"> 2 bands</label>
+                    <label><input type="radio" name="cel-bands" value="3" checked> 3 bands</label>
+                    <label><input type="radio" name="cel-bands" value="4"> 4 bands</label>
+                    <label><input type="radio" name="cel-bands" value="0"> Smooth</label>
+                  </fieldset>
+                  <label class="toggle"><input type="checkbox" class="cel-outline" checked> Inverted-hull outline</label>
+                  <p class="fig-cap">Fig. 3 — A tiny software renderer written for this page to show the techniques. <em>Not a render from the project; those go in the gallery above.</em></p>
+                </div>
+              </div>
+
+              <div class="pf-cols reveal">
+                <div>
+                  <h4 class="mini-title">My part: the character</h4>
+                  <ul class="points">
+                    <li>Procedural geometry for the character</li>
+                    <li>3D transformations and symmetry</li>
+                    <li>Surface normals for lighting</li>
+                    <li>Cel shading</li>
+                    <li>Inverted-hull contour outlines</li>
+                    <li>Head-tilt animation, facial-feature alignment, and animation validation</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="mini-title">Team</h4>
+                  <p>
+                    My teammate built the fire background, which we integrated into the final scene
+                    alongside the character.
+                  </p>
+                  <p class="tags tags--night" aria-label="Technologies">
+                    <span>C++</span><span>OpenGL</span><span>3D modeling</span><span>Transformations</span><span>Shading</span><span>Animation</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- Boeing ---------- -->
+          <article class="project pw reveal" data-cat="se" aria-labelledby="p-boeing">
+            <div class="pw-text">
+              <p class="p-meta">Boeing · Internship project · Software Engineering</p>
+              <h3 class="pw-title" id="p-boeing">Enterprise Data Validation Framework</h3>
+              <p>
+                A reusable JSON Schema validation system for Boeing's customer-facing web platform.
+                Data is checked against schemas with AJV before it causes problems downstream,
+                cutting down on inconsistencies and manual validation work.
+              </p>
+              <p>
+                I built it as a Node.js application with automated unit tests, packaged it with
+                Docker, and wired it into GitHub Actions for continuous integration and deployment.
+                It was delivered into Pulse, Boeing's portal, as a validation framework other services
+                can reuse.
+              </p>
+              <p class="tags" aria-label="Technologies">
+                <span>Node.js</span><span>JavaScript</span><span>AJV</span><span>JSON Schema</span><span>Docker</span><span>GitHub Actions</span>
+              </p>
+            </div>
+            <div class="pw-visual">
+              <ol class="flow" aria-label="Validation and delivery flow">
+                <li><span>JSON Schema</span><small>Define the contract</small></li>
+                <li><span>AJV</span><small>Validate incoming data</small></li>
+                <li><span>Unit tests</span><small>Automated coverage</small></li>
+                <li><span>Docker</span><small>Containerized build</small></li>
+                <li><span>GitHub Actions</span><small>CI/CD pipeline</small></li>
+                <li><span>Pulse</span><small>Delivered to production</small></li>
+              </ol>
+              <div class="demo validator">
+                <div class="demo-bar">
+                  <span class="demo-tag">Interactive</span>
+                  <span class="demo-bar-title">Schema validation, live</span>
+                  <span class="demo-bar-actions">
+                    <button type="button" class="chip-btn" data-example="bad">Broken example</button>
+                    <button type="button" class="chip-btn" data-example="good">Valid example</button>
+                  </span>
+                </div>
+                <div class="validator-grid">
+                  <div>
+                    <p class="v-label">Schema</p>
+                    <pre class="v-code"><code class="v-schema"></code></pre>
+                  </div>
+                  <div>
+                    <label class="v-label" for="v-input">Data — edit me</label>
+                    <textarea id="v-input" class="v-input" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+                  </div>
+                </div>
+                <output class="v-result" for="v-input" aria-live="polite"></output>
+                <p class="fig-cap">Fig. 4 — A toy schema checked by a tiny validator written for this page, with AJV-style error messages. <em>Not Boeing data or code.</em></p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- Smaller projects ---------- -->
+          <div class="pgrid">
+
+            <article class="project ps ps--wide reveal" data-cat="se data" aria-labelledby="p-translate">
+              <p class="p-meta">OpenRefine · Group project</p>
+              <h3 class="ps-title" id="p-translate">Column Translation</h3>
+              <div class="langs" aria-hidden="true">
+                <span>EN</span><span class="langs-arrow">⇄</span><span>ES</span><span class="langs-arrow">⇄</span><span>简体中文</span>
+              </div>
+              <p>
+                A Translate Column workflow for OpenRefine, powered by LibreTranslate. It supports
+                English, Spanish, and Simplified Chinese, detects the language of each cell so
+                mixed-language columns work, and leaves blank, null, and non-text values untouched.
+                Covered by backend and Cypress tests.
+              </p>
+              <p class="tags" aria-label="Technologies"><span>Java</span><span>JavaScript</span><span>REST APIs</span><span>LibreTranslate</span><span>Cypress</span></p>
+            </article>
+
+            <article class="project ps reveal" data-cat="se" aria-labelledby="p-initials">
+              <p class="p-meta">OpenRefine · Contribution</p>
+              <h3 class="ps-title" id="p-initials">Initials Function</h3>
+              <pre class="code" aria-label="Function signature"><code><span class="code-k">GREL</span> initials(s)</code></pre>
+              <p>
+                A new GREL function that extracts initials from a string, integrated into OpenRefine's
+                expression language. It uses <code>Locale.ROOT</code> so results don't change with the
+                user's locale, and comes with unit tests and documentation.
+              </p>
+              <p class="tags" aria-label="Technologies"><span>Java</span><span>JUnit</span><span>OpenRefine</span></p>
+            </article>
+
+            <article class="project ps reveal" data-cat="ai" aria-labelledby="p-voice">
+              <p class="p-meta">Kynos.ai · Deployed in some Sola Salons</p>
+              <h3 class="ps-title" id="p-voice">Voice AI Appointment Automation</h3>
+              <ol class="mini-flow" aria-label="System flow">
+                <li>Caller</li><li>Voice agent</li><li>n8n</li><li>Google Calendar</li>
+              </ol>
+              <p>
+                Customers book, cancel, and reschedule appointments by talking to a voice agent.
+                Structured details pulled from the conversation feed n8n workflows that update
+                Google Calendar, taking manual scheduling off staff's hands.
+              </p>
+              <p class="tags" aria-label="Technologies"><span>n8n</span><span>ElevenLabs</span><span>Google Calendar</span><span>Workflow automation</span><span>Conversational AI</span></p>
+            </article>
+
+            <article class="project ps ps--wide ps--chess reveal" data-cat="se" aria-labelledby="p-chess">
+              <div class="board" aria-hidden="true"></div>
+              <div>
+                <p class="p-meta">Personal project</p>
+                <h3 class="ps-title" id="p-chess">Chess, in C</h3>
+                <p>
+                  A complete, playable chess game written in C with a graphical board. It handles full
+                  move validation, check and checkmate detection, castling, en passant, and turn-based
+                  play.
+                </p>
+                <p class="tags" aria-label="Technologies"><span>C</span><span>Game logic</span><span>GUI development</span></p>
+              </div>
+            </article>
+
+            <article class="project ps ps--full ps--finance reveal" data-cat="se data" aria-labelledby="p-finance">
+              <div>
+                <p class="p-meta">Personal project · Web</p>
+                <h3 class="ps-title" id="p-finance">Personal Finance Tracker</h3>
+                <p>
+                  A responsive web app for tracking spending, with real-time calculations, category
+                  filters, and Chart.js visualizations of where money goes. Data is saved with the
+                  localStorage API, so it's still there next session without a backend.
+                </p>
+                <p class="tags" aria-label="Technologies"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span><span>Chart.js</span></p>
+              </div>
+              <figure class="media">
+                <div class="media-frame" style="--ar: 16 / 10">
+                  <!-- Illustration; to use a real photo, swap the src (e.g. assets/images/finance-tracker.png) and alt -->
+                  <img src="assets/images/finance-tracker.svg" alt="Illustrative mockup of a personal finance dashboard with a category chart, filters, and transactions" width="1600" height="1000" loading="lazy" decoding="async">
+                  <div class="ph" aria-hidden="true">
+                    <span class="ph-label">App screenshot<br><code>assets/images/finance-tracker.png</code></span>
+                  </div>
+                </div>
+              </figure>
+            </article>
+
+          </div>
+          <p class="filter-empty" hidden>No projects in this category yet.</p>
+        </div>
+      </div>
+    </section>
+    <nav class="pager wrap" aria-label="More pages">
+      <a class="pager-link pager-prev" href="experience.html"><span class="pager-label">← Previous</span><span class="pager-name">Experience</span></a>
+      <a class="pager-link pager-next" href="research.html"><span class="pager-label">Next →</span><span class="pager-name">Research</span></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-year>2026</span> Priya Pandit</p>
+      <p class="footer-note">HTML, CSS &amp; vanilla JavaScript · Hosted on GitHub Pages</p>
+      <a href="#top" class="footer-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

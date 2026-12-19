@@ -7,10 +7,17 @@ It is a static site built with HTML, CSS, and vanilla JavaScript, with no build 
 
 ```text
 .
-├── index.html              # All page content, section by section
-├── styles.css              # Design tokens (colours, type) at the top, then one block per section
-├── script.js               # Profile links (PROFILE), nav, filters, scroll reveals, hero animation
-├── demos.js                # Interactive figures 1–4 (spike routing, clustering, cel shading, validator)
+├── index.html              # Home: hero, Fig. 0, short intro, featured projects, experience preview
+├── about.html              # Introduction, education, achievements, interests
+├── experience.html         # All seven roles
+├── projects.html           # All eight projects, filters, Figs. 2–4
+├── research.html           # ISN Lab, Cognitive Robotics Lab, THOR, Fig. 1
+├── skills.html
+├── leadership.html
+├── contact.html
+├── styles.css              # Shared by every page: design tokens at the top, then one block per section
+├── script.js               # Shared by every page: PROFILE links, mobile menu, filters, reveals, Fig. 0
+├── demos.js                # Figs. 1–4; loaded only by projects.html and research.html
 ├── assets/
 │   ├── images/             # Drop your photos and screenshots here (see below)
 │   ├── icons/favicon.svg
@@ -24,14 +31,17 @@ It is a static site built with HTML, CSS, and vanilla JavaScript, with no build 
 
 ```bash
 python3 -m http.server 8000
-# then open http://localhost:8000
+# then open http://localhost:8000  (Home), or e.g. http://localhost:8000/projects.html
 ```
+
+**Navigation.** Every page has its own copy of the same header. The current page's link is marked
+`class="is-active" aria-current="page"` in the HTML. To add or rename a page, update the header on all eight pages.
 
 ## Common edits
 
 **Email, LinkedIn, GitHub.** These are set in `PROFILE` at the top of `script.js`. Changing a value there updates every link that uses it (hero and contact). An empty value shows as a labelled "placeholder".
 
-**Images.** Every image slot in `index.html` has a comment like this:
+**Images.** Every empty image slot (for now, only the portrait on `index.html`) has a comment like this:
 
 ```html
 <!-- REPLACE: add  <img src="assets/images/portrait.jpg" alt="Portrait of Priya Pandit">  here -->
@@ -43,10 +53,10 @@ The image is automatically cropped to fill the frame, and it covers the placehol
 | Slot                           | File                                          |
 | ------------------------------ | --------------------------------------------- |
 | Hero portrait (4:5)            | `assets/images/portrait.jpg`                  |
-| Robotics (4:3)                 | `assets/images/robotics.jpg`                  |
-| Finance tracker (16:10)        | `assets/images/finance-tracker.png`           |
-| STEMPower workshop (4:5)       | `assets/images/stempower-workshop.jpg`        |
-| Jewelry (1:1)                  | `assets/images/jewelry.jpg`                   |
+| Robotics (4:3), research.html  | `assets/images/robotics.jpg`                  |
+| Finance tracker, projects.html | `assets/images/finance-tracker.png`           |
+| STEMPower, leadership.html     | `assets/images/stempower-workshop.jpg`        |
+| Jewelry (1:1), leadership.html | `assets/images/jewelry.jpg`                   |
 
 The Computer Graphics gallery already uses the real project renders: `assets/video/cel-character-final.mp4`
 (with `cel-character-final.jpg` as its still frame) and the `cel-character-*.jpg` images. Phones get the `*-square.jpg` versions.

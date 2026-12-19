@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research — Priya Pandit</title>
+  <meta name="description" content="Research in neuromorphic computing and socially assistive robotics at UC San Diego, and THOR affiliation.">
+  <meta name="author" content="Priya Pandit">
+  <meta name="theme-color" content="#EEF1EA">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research — Priya Pandit">
+  <meta property="og:description" content="Research in neuromorphic computing and socially assistive robotics at UC San Diego, and THOR affiliation.">
+  <meta property="og:url" content="https://panditpriya2006.github.io/research.html">
+  <link rel="canonical" href="https://panditpriya2006.github.io/research.html">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+  <script src="demos.js" defer></script>
+</head>
+
+<body class="page page--research">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="index.html" aria-label="Priya Pandit — home">
+        <span class="nav-brand-name">Priya Pandit</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="research.html" class="is-active" aria-current="page">Research</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="leadership.html">Leadership</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-resume"><a href="assets/documents/Priya_Pandit_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--night" id="research" data-section="experience" aria-labelledby="research-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="kicker-num">04</span>Research &amp; affiliations</p>
+          <h1 class="section-title" id="research-title">Brain-inspired hardware, and robots that read the room.</h1>
+        </header>
+
+        <div class="research-grid">
+          <article class="research-item research-item--neuro reveal">
+            <figure class="media media--night route-fig">
+              <div class="media-frame" style="--ar: 16 / 10">
+                <canvas class="route-canvas" role="img" aria-label="Animated illustration: spikes travel between neuromorphic cores through a two-level router tree."></canvas>
+              </div>
+              <figcaption class="fig-cap fig-cap--night">
+                <span>Fig. 1 — Hierarchical spike routing, sketched. Spikes stay inside a core when they can and climb the router tree when they can't. Click a core to fire it. <em>Conceptual illustration, not hardware data.</em></span>
+                <button type="button" class="chip-btn chip-btn--night route-fire">Fire a core</button>
+              </figcaption>
+            </figure>
+            <p class="research-tag">Neuromorphic computing · ISN Lab</p>
+            <h3 class="research-title">Making simulation and silicon agree</h3>
+            <p>
+              My lab work sits where spiking-network models meet FPGA hardware: a bit-accurate
+              simulator, cross-core debugging, and the tooling that maps large networks onto multiple
+              cores. I'm a co-author on the HiAER-Spike paper, which is forthcoming.
+            </p>
+          </article>
+
+          <article class="research-item research-item--thor reveal">
+            <p class="research-tag">Affiliation</p>
+            <h3 class="research-title">The Neuromorphic Commons <span class="research-abbr">(THOR)</span></h3>
+            <p>
+              I'm a member of the UC San Diego THOR team, which takes part in the broader
+              neuromorphic computing community and works with access to the SpiNNaker2 platform. It
+              connects my ISN Lab work to the wider neuromorphic research community.
+            </p>
+            <p class="research-link"><span aria-hidden="true">↳</span> Connected to my ISN Lab research</p>
+          </article>
+
+          <article class="research-item research-item--robot reveal">
+            <figure class="media media--night">
+              <div class="media-frame" style="--ar: 4 / 3">
+                <!-- Illustration; to use a real photo, swap the src (e.g. assets/images/robotics.jpg) and alt -->
+                <img src="assets/images/robotics.svg" alt="Illustration of a museum guide robot that reads visitor cues and adapts its narration" width="800" height="600" loading="lazy" decoding="async">
+                <div class="ph" aria-hidden="true">
+                  <span class="ph-label">Robotics project image<br><code>assets/images/robotics.jpg</code></span>
+                </div>
+              </div>
+            </figure>
+            <p class="research-tag">Human–robot interaction · Cognitive Robotics Lab</p>
+            <h3 class="research-title">A museum guide that adapts</h3>
+            <p>
+              A socially assistive robot for the Qualcomm Museum, with multimodal pipelines and
+              real-time sentiment analysis so its tour narration can respond to how visitors are
+              feeling.
+            </p>
+          </article>
+        </div>
+
+        <p class="section-foot reveal"><a class="text-link text-link--night" href="experience.html">Full role details on the Experience page <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+    <nav class="pager wrap" aria-label="More pages">
+      <a class="pager-link pager-prev" href="projects.html"><span class="pager-label">← Previous</span><span class="pager-name">Projects</span></a>
+      <a class="pager-link pager-next" href="skills.html"><span class="pager-label">Next →</span><span class="pager-name">Skills</span></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-year>2026</span> Priya Pandit</p>
+      <p class="footer-note">HTML, CSS &amp; vanilla JavaScript · Hosted on GitHub Pages</p>
+      <a href="#top" class="footer-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -86,41 +86,9 @@ const PROFILE = {
     if (e.matches) setMenu(false);
   });
 
-  /* ---- Active section in nav --------------------------------------------- */
-  const navLinks = new Map(
-    [...document.querySelectorAll('[data-nav-link]')].map((a) => [a.dataset.navLink, a])
-  );
-  const sections = [...document.querySelectorAll('[data-section]')];
-
-  const setActive = (key) => {
-    navLinks.forEach((a, k) => {
-      const on = k === key;
-      a.classList.toggle('is-active', on);
-      if (on) a.setAttribute('aria-current', 'true');
-      else a.removeAttribute('aria-current');
-    });
-  };
-
-  // The active section is the last one whose top has passed 40% of the viewport.
-  let ticking = false;
-  const updateActive = () => {
-    ticking = false;
-    const line = window.innerHeight * 0.4;
-    let current = sections[0];
-    for (const s of sections) {
-      if (s.getBoundingClientRect().top <= line) current = s;
-    }
-    // At the very bottom, the last section wins even if it is short.
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
-      current = sections[sections.length - 1];
-    }
-    setActive(current.dataset.section);
-  };
-  window.addEventListener('scroll', () => {
-    if (!ticking) { ticking = true; requestAnimationFrame(updateActive); }
-  }, { passive: true });
-  window.addEventListener('resize', updateActive);
-  updateActive();
+  /* ---- Active page in nav ----------------------------------------------
+     Each page marks its own link with aria-current="page" in the HTML, so the
+     highlight works without JavaScript. */
 
   /* ---- Reveal on scroll --------------------------------------------------- */
   const reveals = document.querySelectorAll('.reveal');
